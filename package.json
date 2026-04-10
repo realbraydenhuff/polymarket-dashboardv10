@@ -1,0 +1,8 @@
+{
+  "name": "polymarket-live-dashboard-v7",
+  "private": true,
+  "type": "commonjs",
+  "engines": {
+    "node": "22.x"
+  }
+}
